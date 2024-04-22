@@ -1,1 +1,1 @@
-Welcome to the VisualNovel wiki!
+Пользовательская документация.
