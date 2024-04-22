@@ -3,7 +3,7 @@
 
 ![изображение](https://github.com/Renegal01/VisualNovel/assets/113025151/858d06a2-0578-4a96-bcd5-244f75d066a4)
 
-### Рисунок 1 - Главное меню
+:### Рисунок 1 - Главное меню
 
 ![изображение](https://github.com/Renegal01/VisualNovel/assets/113025151/d4ad08d4-d385-4afd-8e2c-766627fab115)
 ### Рисунок 2 - Игра
